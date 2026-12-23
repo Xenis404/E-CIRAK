@@ -21,6 +21,12 @@ Verileriniz 2 yerde Saklanır
 Ayrıca Bir Hesap Siteden İndirme Yapmayınız
 
 
-Resmi Site https://e-cirak.netlify.app/
+Resmi Site https://e-cirak.abdullahenisyilmaz6.workers.dev/
 
 Uygulama releases Kısmından İndirebilirsiniz
+
+
+GÜNCELLEME 23.12.2026
+
+
+APK GELDİ ÜSTELİK WİNDOWS SÜRÜMÜNE BAĞLI Yazılım: yiğit furkan şeremet Sunucu Yazılım Xenis404
